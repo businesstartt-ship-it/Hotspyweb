@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotspy — Pure Spices, Real Flavor | Order Chilli, Turmeric & Cumin Online</title>
+<meta name="description" content="Hotspy — 100% pure, additive-free spices from farm to kitchen. Chilli, Turmeric & Cumin powder. Cash on delivery across Bangladesh.">
+
+<!-- ============================================================
+     AD PIXELS — paste your Meta & TikTok pixel snippets below.
+     app.js already calls fbq()/ttq() for PageView, ViewContent,
+     AddToCart, InitiateCheckout & Purchase — just add your IDs here.
+     ============================================================ -->
+<!-- <script> Meta Pixel snippet goes here </script> -->
+<!-- <script> TikTok Pixel snippet goes here </script> -->
+
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Manrope:wght@500;600;700;800&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav-row">
+    <a href="#home" class="brand">
+      <img src="assets/logo.png" alt="Hotspy logo">
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#bestsellers">Best Sellers</a>
+      <a href="#menu">Menu</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="cartIconBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#bestsellers">Best Sellers</a>
+  <a href="#menu">Menu</a>
+  <a href="#delivery">Delivery</a>
+  <a href="#faq">FAQ</a>
+  <a href="#" class="btn btn-flame" id="cartIconBtnMobile" onclick="document.getElementById('cartIconBtn').click();return false;">View Cart</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="embers" id="embers"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">100% Pure &amp; Natural · No Additives</span>
+      <h1>Pure Fire.<br><em>Real</em> Flavor.</h1>
+      <p class="lede">Hotspy spices are stone-ground from real chillies, turmeric root and roasted cumin — no fillers, no colour, no shortcuts. From our farms straight to your kitchen.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-flame">
+          Shop the Menu
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#bestsellers" class="btn btn-ghost">See Best Sellers</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Cash on Delivery</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> No Preservatives</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Sealed &amp; Tamper-Proof</div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glow"></div>
+      <img class="hero-jar" src="assets/chilli.jpg" alt="Hotspy Chilli Powder jar" draggable="false">
+      <div class="hero-badge b1">🔥 Stone-Ground Chilli</div>
+      <div class="hero-badge b2">🌿 Farm to Kitchen</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TICKER ================= -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>🔥 Free delivery inside Dhaka on orders ৳999+</span>
+    <span>🌶️ 100% Pure &amp; Natural — No Additives</span>
+    <span>💵 Cash on Delivery Available Nationwide</span>
+    <span>📦 Sealed &amp; Tamper-Proof Packaging</span>
+    <span>🔥 Free delivery inside Dhaka on orders ৳999+</span>
+    <span>🌶️ 100% Pure &amp; Natural — No Additives</span>
+    <span>💵 Cash on Delivery Available Nationwide</span>
+    <span>📦 Sealed &amp; Tamper-Proof Packaging</span>
+  </div>
+</div>
+
+<!-- ================= BEST SELLERS ================= -->
+<section class="section" id="bestsellers">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Customer Favourites</span>
+      <h2>Best sellers, on repeat.</h2>
+      <p>The two jars that never leave our customers' kitchens — reordered again and again.</p>
+    </div>
+    <div class="grid-products grid-2" id="bestGrid"></div>
+  </div>
+</section>
+
+<!-- ================= MENU / SHOP ================= -->
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Full Menu</span>
+      <h2>Shop all Hotspy spices.</h2>
+      <p>Pick your weight, add to cart, and check out with Cash on Delivery.</p>
+    </div>
+    <div class="tabs reveal">
+      <button class="tab-chip active" data-filter="all">All</button>
+      <button class="tab-chip" data-filter="chilli">Chilli</button>
+      <button class="tab-chip" data-filter="turmeric">Turmeric</button>
+      <button class="tab-chip" data-filter="cumin">Cumin</button>
+      <button class="tab-chip" data-filter="combo">Combo</button>
+    </div>
+    <div class="grid-products" id="shopGrid"></div>
+  </div>
+</section>
+
+<!-- ================= WHY HOTSPY ================= -->
+<section class="section" style="background:var(--ink-2);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Hotspy</span>
+      <h2>Recommended for a reason.</h2>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h4>Farm Direct</h4>
+        <p>Sourced straight from Bangladeshi farms, cutting out the middlemen.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg></div>
+        <h4>No Additives</h4>
+        <p>No colour, no filler, no preservatives — just the spice itself.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>Ground Fresh</h4>
+        <p>Milled in small batches so every jar reaches you at peak aroma.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg></div>
+        <h4>Sealed &amp; Safe</h4>
+        <p>Tamper-proof jars, checked before they leave our packing table.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Loved by home cooks</span>
+      <h2>What customers are saying.</h2>
+    </div>
+    <div class="testi-track reveal-stagger">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The chilli powder actually smells like chilli. My biryani hasn't looked this red without a single drop of food colour."</p>
+        <div class="testi-who"><div class="testi-avatar">R</div><div><strong>Rumana A.</strong><span>Mirpur, Dhaka</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Ordered the trio combo — turmeric colour is so deep, a little goes a long way. Delivery was quick and the jars arrived sealed."</p>
+        <div class="testi-who"><div class="testi-avatar">S</div><div><strong>Shakil H.</strong><span>Chattogram</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Cash on delivery made it easy to try for the first time. Cumin powder is roasted just right — reordering the 500g next time."</p>
+        <div class="testi-who"><div class="testi-avatar">N</div><div><strong>Nusrat J.</strong><span>Sylhet</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DELIVERY ================= -->
+<section class="section" id="delivery" style="background:var(--ink-2);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Delivery &amp; Payment</span>
+      <h2>Straight to your door.</h2>
+      <p>Cash on Delivery is available everywhere we ship. Online payment is coming soon.</p>
+    </div>
+    <div class="deliver-grid">
+      <div class="reveal">
+        <div class="zone-card">
+          <div class="zone-head"><h4>Inside Dhaka</h4><span class="zone-price">৳70</span></div>
+          <ul class="zone-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Delivered in 1–3 days</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Free delivery on orders over ৳999</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Pay cash when your order arrives</li>
+          </ul>
+        </div>
+        <div class="zone-card">
+          <div class="zone-head"><h4>Outside Dhaka</h4><span class="zone-price">৳130</span></div>
+          <ul class="zone-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Delivered in 3–5 days via courier</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Free delivery on orders over ৳1,499</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Cash on Delivery across Bangladesh</li>
+          </ul>
+        </div>
+      </div>
+      <div class="reveal secure-panel">
+        <h4>Ordering with Hotspy is safe</h4>
+        <div class="secure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <div><strong>Secure checkout</strong><span>Your details are only used to process and deliver your order.</span></div>
+        </div>
+        <div class="secure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg>
+          <div><strong>Pay only on delivery</strong><span>Cash on Delivery — you pay when the jar is in your hands.</span></div>
+        </div>
+        <div class="secure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
+          <div><strong>Tamper-proof jars</strong><span>Every jar is sealed and checked before it ships.</span></div>
+        </div>
+        <div class="secure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><strong>Real support</strong><span>Message us on WhatsApp for any order question.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Frequently asked questions.</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Is Cash on Delivery really available everywhere?<span class="plus"></span></button>
+        <div class="faq-a"><p>Yes — Cash on Delivery is available across Bangladesh, inside and outside Dhaka. Online payment is being added soon for customers who prefer to pay in advance.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does delivery take?<span class="plus"></span></button>
+        <div class="faq-a"><p>Orders inside Dhaka usually arrive within 1–3 days. Orders outside Dhaka are delivered by courier within 3–5 days, depending on your area.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are there any additives or preservatives?<span class="plus"></span></button>
+        <div class="faq-a"><p>No. Every Hotspy jar is 100% pure spice — no added colour, no fillers, no preservatives. What you see on the label is what's in the jar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How should I store my spices?<span class="plus"></span></button>
+        <div class="faq-a"><p>Keep the jar tightly sealed in a cool, dry place away from direct sunlight. Use a dry spoon each time to keep moisture out and flavour locked in.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I return or exchange a product?<span class="plus"></span></button>
+        <div class="faq-a"><p>If your jar arrives damaged or incorrect, message us within 24 hours of delivery with a photo and we'll arrange a replacement.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer bulk or wholesale orders?<span class="plus"></span></button>
+        <div class="faq-a"><p>Yes — for restaurants, shops, or bulk home orders, message us directly on WhatsApp and we'll put together a custom quote.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BANNER ================= -->
+<section class="wrap" style="padding-bottom:20px;">
+  <div class="cta-banner reveal">
+    <div>
+      <h3>Try the Hotspy Trio Combo</h3>
+      <p>Chilli, Turmeric &amp; Cumin — everything your kitchen needs, in one order.</p>
+    </div>
+    <a href="#menu" class="btn btn-paper">Shop the Combo</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="brand"><img src="assets/logo.png" alt="Hotspy logo" style="height:30px;"></div>
+        <p>Pure spices, real flavor — stone-ground and sealed fresh from our farms to your kitchen.</p>
+        <div class="pay-row">
+          <span class="pay-chip">Cash on Delivery</span>
+          <span class="pay-chip soon">Online Payment — Soon</span>
+        </div>
+        <div class="footer-social">
+          <a class="icon-btn" href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a class="icon-btn" href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a class="icon-btn" href="#" aria-label="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.5 2.3 2 3.8 4.3 4v3c-1.5 0-3-.5-4.3-1.4v6.1a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 1 .1v3.1a2.6 2.6 0 1 0 1.8 2.5V3H16z"/></svg></a>
+          <a class="icon-btn" href="#" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6.2.4.9 1.5 2 2.4 1.3 1.1 2.3 1.5 2.7 1.6.3.1.5.1.6-.1l.7-.9c.2-.3.4-.2.7-.1l1.8.9c.2.1.4.2.5.3.1.2.1 1-.1 1.7z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="#menu">Chilli Powder</a></li>
+          <li><a href="#menu">Turmeric Powder</a></li>
+          <li><a href="#menu">Cumin Powder</a></li>
+          <li><a href="#menu">Trio Combo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Help</h5>
+        <ul>
+          <li><a href="#delivery">Delivery Info</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+8801000000000">+880 1000-000000</a></li>
+          <li><a href="mailto:hello@hotspy.shop">hello@hotspy.shop</a></li>
+          <li><a href="#">Dhaka, Bangladesh</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Hotspy. All rights reserved.</span>
+      <span>Pure Spices · Real Flavor</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h3>Your Cart</h3>
+    <button class="drawer-close" id="drawerClose" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="field" style="margin-bottom:14px;">
+      <label>Delivery Zone</label>
+      <select id="zoneSelect">
+        <option value="insideDhaka">Inside Dhaka — ৳70</option>
+        <option value="outsideDhaka">Outside Dhaka — ৳130</option>
+      </select>
+    </div>
+    <div class="sum-row"><span>Subtotal</span><span id="sumSubtotal">৳0</span></div>
+    <div class="sum-row"><span>Delivery</span><span id="sumDelivery">—</span></div>
+    <div class="sum-row total"><span>Total</span><span id="sumTotal">৳0</span></div>
+    <div class="free-ship-note" id="freeShipNote"></div>
+    <button class="btn btn-flame btn-block" id="checkoutBtn" style="margin-top:16px;" disabled>Checkout</button>
+  </div>
+</aside>
+
+<!-- ================= CHECKOUT MODAL ================= -->
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3>Checkout</h3>
+      <button class="drawer-close" id="checkoutClose" aria-label="Close checkout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+
+      <div id="checkoutFormWrap">
+        <form id="checkoutForm" novalidate>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g. Rumana Akter" required>
+              <span class="err">Please enter your name</span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" required>
+              <span class="err">Enter a valid BD phone number</span>
+            </div>
+            <div class="field">
+              <label for="area">Delivery Zone</label>
+              <select id="area" name="area" required>
+                <option value="">Select zone</option>
+                <option value="insideDhaka">Inside Dhaka</option>
+                <option value="outsideDhaka">Outside Dhaka</option>
+              </select>
+              <span class="err">Please select a zone</span>
+            </div>
+            <div class="field full">
+              <label for="address">Full Delivery Address</label>
+              <textarea id="address" name="address" placeholder="House, road, area, city" required></textarea>
+              <span class="err">Please enter your full address</span>
+            </div>
+            <div class="field full">
+              <label for="notes">Order Notes (optional)</label>
+              <textarea id="notes" name="notes" placeholder="Anything we should know?"></textarea>
+            </div>
+          </div>
+
+          <div class="field full" style="margin-top:8px;">
+            <label>Payment Method</label>
+            <div class="pay-options">
+              <div class="pay-opt selected" data-pay="cod">
+                <div class="pay-radio"></div>
+                <div><strong>Cash on Delivery</strong><span>Pay in cash when your order arrives</span></div>
+                <span class="pay-tag">Available</span>
+              </div>
+              <div class="pay-opt disabled" data-pay="online">
+                <div class="pay-radio"></div>
+                <div><strong>Online Payment</strong><span>Card / bKash / Nagad</span></div>
+                <span class="pay-tag soon">Coming Soon</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-summary" id="orderSummaryBody"></div>
+
+          <button type="submit" class="btn btn-flame btn-block" style="margin-top:22px;">Place Order — Cash on Delivery</button>
+          <div class="lock-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Your information is only used to process this order
+          </div>
+        </form>
+      </div>
+
+      <div class="success-state" id="checkoutSuccess" style="display:none;">
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <h3>Order placed!</h3>
+        <p>Thank you — we've received your order. Our team will call you shortly to confirm delivery details.</p>
+        <span class="order-id" id="orderIdOut">#HP0000000</span>
+        <div style="margin-top:26px;">
+          <button class="btn btn-ghost" id="continueShopping">Continue Shopping</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ================= TOAST ================= -->
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+  <span>Added to cart</span>
+</div>
+
+<!-- ================= BACK TO TOP ================= -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="app.js"></script>
+</body>
+</html>
